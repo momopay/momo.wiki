@@ -38,7 +38,7 @@ if($n['status'] != 'Masternode successfully started'){
                 echo "start-alias successful".PHP_EOL;
         }
 }
-~   
+?>
 
 3.put at /home, modify the MN id and momod && momo-cli dir location
 
